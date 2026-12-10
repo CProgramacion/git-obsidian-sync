@@ -4,6 +4,7 @@ parameters:
     paths:
         - src
         - tests
+        - bin/git-obsidian
     tmpDir: var/cache/phpstan
     treatPhpDocTypesAsCertain: false
     reportUnmatchedIgnoredErrors: true
