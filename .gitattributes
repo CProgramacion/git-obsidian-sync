@@ -1,0 +1,19 @@
+* text=auto eol=lf
+
+# Los scripts que ejecuta Git Bash / sh deben conservar LF incluso en Windows.
+*.sh text eol=lf
+bin/git-obsidian text eol=lf
+*.php text eol=lf
+
+# Scripts nativos de Windows.
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Excluidos de los paquetes de distribución (composer --prefer-dist).
+/tests export-ignore
+/.github export-ignore
+/phpstan.neon export-ignore
+/phpcs.xml.dist export-ignore
+/phpunit.xml export-ignore
+/.editorconfig export-ignore
