@@ -1,0 +1,12 @@
+{
+    "name": "git-obsidian-sync-mermaid-validator",
+    "private": true,
+    "description": "Validación opcional de los diagramas generados con el parser y el renderizador reales de Mermaid.",
+    "scripts": {
+        "validate": "node validate.js"
+    },
+    "devDependencies": {
+        "mermaid": "^11.4.1",
+        "playwright": "^1.49.0"
+    }
+}

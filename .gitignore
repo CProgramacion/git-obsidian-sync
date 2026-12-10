@@ -10,3 +10,5 @@
 Thumbs.db
 *.log
 .git-obsidian.json
+/tools/mermaid/node_modules/
+/tools/mermaid/package-lock.json
